@@ -1,0 +1,6 @@
+{
+  "name": "SQL Query Linter & Style Fixer",
+  "description": "An interactive blueprint platform, code generator, architecture designer, and real-time SQL linting and refactoring simulation engine for the SQL Query Linter & Style Fixer project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
